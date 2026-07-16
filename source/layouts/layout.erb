@@ -44,6 +44,10 @@ under the License.
   </head>
 
   <body class="<%= page_classes %>" data-languages="<%=h language_tabs.map{ |lang| lang.is_a?(Hash) ? lang.keys.first : lang }.to_json %>">
+    <button id="dark-mode-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <span class="icon-light" aria-hidden="true">&#9789;</span><!-- moon: shown in light mode -->
+      <span class="icon-dark" aria-hidden="true">&#9788;</span><!-- sun: shown in dark mode -->
+    </button>
     <a href="#" id="nav-button">
       <span>
         NAV

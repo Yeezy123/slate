@@ -92,6 +92,25 @@ $nav-footer-border-color: #666 !default;
 $search-box-border-color: #666 !default;
 
 
+// DARK MODE
+////////////////////
+// These colors are applied when the <body> has the `.dark-mode` class, which
+// is toggled at runtime by the theme switcher (see javascripts/app/_darkmode.js).
+// The right-hand code column is already dark in the default theme; these values
+// bring the left-hand content column into a matching dark treatment.
+$dark-main-bg: #181d20 !default;         // content background
+$dark-main-text: #c3ccd1 !default;       // content body text
+$dark-heading-text: #eef3f6 !default;    // headings
+$dark-heading-bg: #1f262a !default;      // h1 banner background
+$dark-heading-border: #2f383d !default;  // heading / table borders
+$dark-link: #4ea1ff !default;            // content links (softened for dark bg)
+$dark-table-odd: lighten($dark-main-bg, 4%) !default;
+$dark-table-even: lighten($dark-main-bg, 2%) !default;
+$dark-inline-code-bg: rgba(255, 255, 255, 0.08) !default; // inline `code`
+$dark-code-bg: #0d1114 !default;         // code samples column
+$dark-annotation-bg: #05070a !default;   // code annotations (blockquotes)
+
+
 ////////////////////////////////////////////////////////////////////////////////
 // INTERNAL
 ////////////////////////////////////////////////////////////////////////////////
